@@ -1,0 +1,37 @@
+/* Used Generative AI to Create A Base Index.css file To Test If Tailwind Was Working*/
+
+
+@import "tailwindcss";
+
+/* Site Theme Colors and Font */
+@theme {
+  --color-brand: #1F4D3A;
+  --color-brand-dark: #143527;
+  --color-brand-light: #E3EFE9;
+  --color-accent: #E8742A;
+  --color-accent-dark: #C45A14;
+  --color-snow: #F7F9F8;
+  --color-line: #D5DDD9;
+  --color-granite: #1E2A26;
+  --color-stone: #5F6F68;
+  --color-star: #F2B134;
+  --color-danger: #C0392B;
+  --font-sans: "Inter", system-ui, sans-serif;
+}
+
+/* Base styles */
+@layer base {
+  body {
+    @apply bg-snow text-granite font-sans;
+  }
+
+
+  dialog {
+    margin: auto;
+  }
+
+
+  button:not(:disabled) {
+    cursor: pointer;
+  }
+}
