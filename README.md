@@ -1,4 +1,4 @@
-# COMP4513 Assignment2 Live
+# COMP 4513 Assignment 2 Live
 
 HOSTING REPO FOR ASSIGNMENT 2
 
