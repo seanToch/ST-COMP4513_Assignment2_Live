@@ -1,6 +1,6 @@
 # COMP 4513 Assignment 2 Live
 
-HOSTING REPO FOR ASSIGNMENT 2
+HOSTING REPO FOR ASSIGNMENT 2 -- *Project Updated To Use HashRouter For Hosting Purposes*
 
 **CODE CITATIONS**
 
